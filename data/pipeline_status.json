@@ -1,6 +1,6 @@
 {
-  "timestamp": "2026-12-26T12:42:03.044017",
-  "elapsed_seconds": 67.62667393684387,
+  "timestamp": "2026-12-27T12:54:02.312700",
+  "elapsed_seconds": 57.67058777809143,
   "status": "success",
   "summary": {
     "total": 3,
@@ -10,21 +10,21 @@
   "scrapers": {
     "sicro_insumos": {
       "status": "success",
-      "elapsed_seconds": 45.75267744064331,
+      "elapsed_seconds": 42.07068204879761,
       "error": null,
-      "timestamp": "2026-12-26T12:42:03.044150"
+      "timestamp": "2026-12-27T12:54:02.312791"
     },
     "sicro_equipamentos": {
       "status": "success",
-      "elapsed_seconds": 1.3715012073516846,
+      "elapsed_seconds": 1.216871976852417,
       "error": null,
-      "timestamp": "2026-12-26T12:42:03.044150"
+      "timestamp": "2026-12-27T12:54:02.312791"
     },
     "sicro_composicoes": {
       "status": "success",
-      "elapsed_seconds": 20.502420902252197,
+      "elapsed_seconds": 14.382972478866577,
       "error": null,
-      "timestamp": "2026-12-26T12:42:03.044150"
+      "timestamp": "2026-12-27T12:54:02.312791"
     }
   }
 }
